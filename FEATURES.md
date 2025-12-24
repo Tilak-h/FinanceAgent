@@ -2,9 +2,18 @@
 
 ## 🎯 Overview
 
-FinanceAgent is an intelligent financial management application that helps you track expenses, predict overspending, and optimize your budget through dynamic monitoring and AI-powered personalized recommendations.
+FinanceAgent is an intelligent financial management application that helps you track expenses, predict overspending, and optimize your budget through dynamic monitoring and AI-powered personalized recommendations. Now featuring an interactive AI chatbot assistant!
 
 ## ✨ Key Features
+
+### 💬 AI Chatbot Assistant (NEW!)
+- **Real-Time Conversations**: Chat with an intelligent financial assistant powered by Groq's Llama 3.3 70B model
+- **Context-Aware Responses**: The chatbot knows your current financial situation (spending, budgets, goals)
+- **Streaming Responses**: See answers appear in real-time for a natural conversation flow
+- **Financial Expertise**: Get advice on budgeting, saving, investing, and personal finance
+- **Always Available**: Floating chat button accessible from any page
+- **Minimizable Interface**: Keep the chat open while browsing other pages
+- **Personalized Help**: Receive recommendations based on your actual financial data
 
 ### 📊 Expense Tracking
 - **Easy Recording**: Quickly add expenses with amount, category, and description
@@ -75,6 +84,31 @@ FinanceAgent is an intelligent financial management application that helps you t
 3. **Add Expenses**: Start recording your daily expenses
 4. **Set Goals**: Create financial goals you want to achieve
 5. **Get Insights**: Use the AI insights feature for personalized recommendations
+6. **Chat with Assistant**: Click the chat button to ask questions and get financial advice
+
+## 💬 Using the AI Chatbot
+
+The AI chatbot assistant is your personal financial advisor, available 24/7. Here's what you can ask:
+
+### Financial Advice
+- "How can I save more money each month?"
+- "What's a good budgeting strategy for beginners?"
+- "Should I focus on paying off debt or saving?"
+- "How much should I have in my emergency fund?"
+
+### App-Specific Help
+- "How do I set up a budget?"
+- "What do the overspending predictions mean?"
+- "How can I track my financial goals?"
+- "Explain my spending patterns"
+
+### Personalized Insights
+- "Am I spending too much on food?"
+- "How am I doing with my budget this month?"
+- "What categories should I cut back on?"
+- "Am I on track to meet my savings goals?"
+
+The chatbot has access to your current financial data and provides context-aware responses tailored to your situation.
 
 ## 📱 Pages Overview
 
@@ -126,9 +160,11 @@ Personalize your experience:
 - **Tailwind CSS**: Utility-first styling for consistent design
 - **shadcn/ui**: High-quality, accessible UI components
 - **Recharts**: Beautiful, responsive charts
+- **Groq AI**: Powered by Llama 3.3 70B for intelligent chatbot responses
 - **LLM Integration**: Advanced AI for intelligent insights
 - **localStorage**: Persistent data without backend
 - **Date-fns**: Robust date formatting and manipulation
+- **Real-time Streaming**: Smooth AI response streaming for natural conversations
 
 ## 💡 Smart Features
 

@@ -61,6 +61,28 @@ export interface SavingsSuggestion {
   tips: string[];
 }
 
+export type UserRole = 'user' | 'admin';
+
+export interface Profile {
+  id: string;
+  username: string;
+  email: string | null;
+  full_name: string | null;
+  avatar_url: string | null;
+  role: UserRole;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface PublicProfile {
+  id: string;
+  username: string;
+  full_name: string | null;
+  avatar_url: string | null;
+  role: UserRole;
+  created_at: string;
+}
+
 export const EXPENSE_CATEGORIES = [
   { id: 'food', name: 'Food & Dining', icon: '🍔' },
   { id: 'transport', name: 'Transportation', icon: '🚗' },

@@ -99,3 +99,17 @@ All colors MUST be HSL.
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  .chart-gradient-primary {
+    background: linear-gradient(180deg, hsl(var(--primary) / 0.3) 0%, hsl(var(--primary) / 0) 100%);
+  }
+  
+  .chart-gradient-success {
+    background: linear-gradient(180deg, hsl(var(--success) / 0.3) 0%, hsl(var(--success) / 0) 100%);
+  }
+  
+  .chart-gradient-warning {
+    background: linear-gradient(180deg, hsl(var(--warning) / 0.3) 0%, hsl(var(--warning) / 0) 100%);
+  }
+}

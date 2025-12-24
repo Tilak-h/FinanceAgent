@@ -1,0 +1,37 @@
+╔══════════════════════════════════════════════════════════════╗
+║           QUICK PUSH COMMANDS - Copy & Paste                 ║
+╚══════════════════════════════════════════════════════════════╝
+
+📌 STEP 1: Get GitHub Personal Access Token
+   → Go to: https://github.com/settings/tokens
+   → Click: "Generate new token (classic)"
+   → Select: "repo" scope
+   → Copy the token!
+
+📌 STEP 2: Push to GitHub (HTTPS Method)
+   Run this command:
+   
+   git push -u origin master
+   
+   When prompted:
+   - Username: Tilak-h
+   - Password: [Paste your Personal Access Token]
+
+📌 STEP 3: Verify on GitHub
+   → Visit: https://github.com/Tilak-h/FinanceAgent-App
+   → Check that .env is NOT there
+   → Check that .env.example IS there
+
+╔══════════════════════════════════════════════════════════════╗
+║                    SECURITY CHECKLIST                        ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ .env removed from git tracking
+✅ .env.example created
+✅ .gitignore updated
+✅ README.md updated
+✅ All commits ready
+
+⚠️  NEVER commit your .env file!
+⚠️  Use Personal Access Token, NOT your GitHub password!
+

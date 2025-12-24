@@ -3,6 +3,10 @@ import Expenses from './pages/Expenses';
 import Budgets from './pages/Budgets';
 import Goals from './pages/Goals';
 import Settings from './pages/Settings';
+import Login from './pages/Login';
+import Signup from './pages/Signup';
+import Profile from './pages/Profile';
+import Admin from './pages/Admin';
 import type { ReactNode } from 'react';
 
 interface RouteConfig {
@@ -42,6 +46,30 @@ const routes: RouteConfig[] = [
     path: '/settings',
     element: <Settings />,
     visible: true,
+  },
+  {
+    name: 'Login',
+    path: '/login',
+    element: <Login />,
+    visible: false,
+  },
+  {
+    name: 'Signup',
+    path: '/signup',
+    element: <Signup />,
+    visible: false,
+  },
+  {
+    name: 'Profile',
+    path: '/profile',
+    element: <Profile />,
+    visible: false,
+  },
+  {
+    name: 'Admin',
+    path: '/admin',
+    element: <Admin />,
+    visible: false,
   },
 ];
 

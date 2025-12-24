@@ -1,92 +1,159 @@
 # Welcome to Your Miaoda Project
+Miaoda Application Link URL
+    URL:https://medo.dev/projects/app-899hkozia0ox
 
-## Project Info
+# 💰 Personal Finance & Budgeting Agent
 
-## Project Directory
+An intelligent financial management tool that helps users track expenses, predict overspending, and optimize their budget through dynamic monitoring and personalized recommendations.
+
+## ✨ Features
+
+- **📊 Expense Tracking**: Record and categorize daily expenses with visual spending history and patterns
+- **🔮 Overspending Prediction**: AI-powered analysis to forecast potential budget overruns with early warnings
+- **💡 Savings Plan Suggestions**: Personalized savings recommendations based on income and spending patterns
+- **🤖 Agentic Behavior**: 
+  - Learns from user spending habits
+  - Sets and tracks monthly financial goals
+  - Sends alerts before budget thresholds are reached
+  - Dynamically adjusts plans based on changing financial situations
+- **🔐 User Authentication**: Secure login and signup with profile management
+- **👥 Admin Panel**: Administrative dashboard for user management
+- **🌓 Dark Mode**: Built-in dark mode support for comfortable viewing
+
+## 🎨 Design
+
+- **Color Scheme**: Professional blue (#2C5F8D) paired with fresh green (#4CAF50) for savings and warm orange (#FF9800) for alerts
+- **Visual Style**: Smooth rounded corners, subtle card shadows, clean charts with gradient fills, minimalist outlined icons
+- **Layout**: Dashboard-style card layout with key metrics prominently displayed
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- Node.js ≥ 20
+- npm ≥ 10
+- Supabase account (for backend services)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Tilak-h/FinanceAgent-App.git
+   cd FinanceAgent-App
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Set up environment variables**
+   
+   Copy `.env.example` to `.env` and fill in your credentials:
+   ```bash
+   cp .env.example .env
+   ```
+   
+   Then edit `.env` with your Supabase credentials:
+   ```env
+   VITE_APP_ID=your-app-id-here
+   VITE_SUPABASE_URL=https://your-project-id.supabase.co
+   VITE_SUPABASE_ANON_KEY=your-supabase-anon-key-here
+   ```
+
+4. **Set up Supabase database**
+   
+   Run the migration files in your Supabase project:
+   - Go to your Supabase dashboard
+   - Navigate to SQL Editor
+   - Run the migration files from `supabase/migrations/` in order
+
+5. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+6. **Open your browser**
+   
+   Navigate to `http://localhost:5173`
+
+## 📁 Project Structure
 
 ```
-├── README.md # Documentation
-├── components.json # Component library configuration
-├── eslint.config.js # ESLint configuration
-├── index.html # Entry file
-├── package.json # Package management
-├── postcss.config.js # PostCSS configuration
-├── public # Static resources directory
-│   ├── favicon.png # Icon
-│   └── images # Image resources
-├── src # Source code directory
-│   ├── App.tsx # Entry file
-│   ├── components # Components directory
-│   ├── context # Context directory
-│   ├── db # Database configuration directory
-│   ├── hooks # Common hooks directory
-│   ├── index.css # Global styles
-│   ├── layout # Layout directory
-│   ├── lib # Utility library directory
-│   ├── main.tsx # Entry file
-│   ├── routes.tsx # Routing configuration
-│   ├── pages # Pages directory
-│   ├── services # Database interaction directory
-│   ├── types # Type definitions directory
-├── tsconfig.app.json # TypeScript frontend configuration file
-├── tsconfig.json # TypeScript configuration file
-├── tsconfig.node.json # TypeScript Node.js configuration file
-└── vite.config.ts # Vite configuration file
+├── src/
+│   ├── components/        # React components
+│   │   ├── ui/           # shadcn/ui components
+│   │   ├── common/       # Common components (Header, Footer, etc.)
+│   │   └── features/     # Feature-specific components
+│   ├── pages/            # Page components
+│   ├── contexts/         # React contexts (Auth, Theme)
+│   ├── db/               # Database configuration and API
+│   ├── hooks/            # Custom React hooks
+│   ├── lib/              # Utility functions
+│   ├── services/         # External services
+│   ├── types/            # TypeScript type definitions
+│   └── routes.tsx        # Route configuration
+├── supabase/
+│   └── migrations/       # Database migration files
+├── public/               # Static assets
+├── .env.example          # Environment variables template
+└── README.md             # This file
 ```
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-Vite, TypeScript, React, Supabase
+- **Frontend**: React 18 + TypeScript + Vite
+- **Styling**: Tailwind CSS + shadcn/ui
+- **Backend**: Supabase (PostgreSQL + Auth + Storage)
+- **State Management**: React Context + Hooks
+- **Routing**: React Router v6
+- **Charts**: Recharts
+- **Icons**: Lucide React
 
-## Development Guidelines
+## 🔒 Security
 
-### How to edit code locally?
+- Environment variables are excluded from version control
+- Supabase Row Level Security (RLS) policies protect user data
+- Secure authentication with JWT tokens
+- Admin-only routes protected with role-based access control
 
-You can choose [VSCode](https://code.visualstudio.com/Download) or any IDE you prefer. The only requirement is to have Node.js and npm installed.
+## 📝 Available Scripts
 
-### Environment Requirements
+```bash
+# Start development server
+npm run dev
 
-```
-# Node.js ≥ 20
-# npm ≥ 10
-Example:
-# node -v   # v20.18.3
-# npm -v    # 10.8.2
-```
+# Build for production
+npm run build
 
-### Installing Node.js on Windows
+# Preview production build
+npm run preview
 
-```
-# Step 1: Visit the Node.js official website: https://nodejs.org/, click download. The website will automatically suggest a suitable version (32-bit or 64-bit) for your system.
-# Step 2: Run the installer: Double-click the downloaded installer to run it.
-# Step 3: Complete the installation: Follow the installation wizard to complete the process.
-# Step 4: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
-```
+# Run linter
+npm run lint
 
-### Installing Node.js on macOS
-
-```
-# Step 1: Using Homebrew (Recommended method): Open Terminal. Type the command `brew install node` and press Enter. If Homebrew is not installed, you need to install it first by running the following command in Terminal:
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-Alternatively, use the official installer: Visit the Node.js official website. Download the macOS .pkg installer. Open the downloaded .pkg file and follow the prompts to complete the installation.
-# Step 2: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
+# Type check
+npm run type-check
 ```
 
-### After installation, follow these steps:
+## 🤝 Contributing
 
-```
-# Step 1: Download the code package
-# Step 2: Extract the code package
-# Step 3: Open the code package with your IDE and navigate into the code directory
-# Step 4: In the IDE terminal, run the command to install dependencies: npm i
-# Step 5: In the IDE terminal, run the command to start the development server: npm run dev -- --host 127.0.0.1
-# Step 6: if step 5 failed, try this command to start the development server: npx vite --host 127.0.0.1
-```
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-### How to develop backend services?
+## 📄 License
 
-Configure environment variables and install relevant dependencies.If you need to use a database, please use the official version of Supabase.
+This project is open source and available under the MIT License.
 
-## Learn More
+## 🙏 Acknowledgments
 
-You can also check the help documentation: Download and Building the app（ [https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en](https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en)）to learn more detailed content.
+- Built with [Miaoda](https://miaoda.baidu.com) - AI-powered development platform
+- UI components from [shadcn/ui](https://ui.shadcn.com)
+- Backend powered by [Supabase](https://supabase.com)
+
+## 📧 Contact
+
+For questions or support, please open an issue on GitHub.
+
+---
+
+**Note**: Remember to never commit your `.env` file to version control. Always use `.env.example` as a template.
